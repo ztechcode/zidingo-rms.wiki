@@ -23,4 +23,13 @@ No internal applicable documents have been identified for this project.
 
 ## Other Referenced Documents
 
+# DEFINITIONS, ACRONYMS AND ABBREVIATIONS
+
+## Definitions
+
+## Acronyms
+
+## Abbreviations
+
+# REQUIREMENTS
 
