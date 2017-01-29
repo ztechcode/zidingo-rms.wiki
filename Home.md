@@ -4,8 +4,8 @@ Zidingo Requirements Management System was born of the need for an affordable (p
 
 A survey of the open source market has shown that most of the available products have a very strong Software Engineering bias, focusing on software terminologies like uses cases and integration to software configuration management and test tools.
 
-Zidingo RMS aims to fill the gap, so that freelance systems engineering professionals and Very Small & Medium Entities (VSME) as defined in [ISO/IEC 29110](http://www.iso.org/iso/catalogue_detail?csnumber=62711) can undertake low to medium budget projects without investing large sums of money on engineering tools.
+Zidingo RMS aims to fill the gap, so that **freelance systems engineering professionals** and **Very Small & Medium Entities (VSME)** as defined in [ISO/IEC 29110](http://www.iso.org/iso/catalogue_detail?csnumber=62711) can undertake low to medium budget projects without investing large sums of money on engineering tools.
 
 Zidingo RMS is intended to be standards compliant to allow import/export of requirements with other tools as well as to interface with other project tools like [CMDBuild](http://www.cmdbuild.org/en/) for configuration management.
 
-
+Please look at the Zidingo RMS Software Requirements Specification for details. Any comments and contributions are welcome.
