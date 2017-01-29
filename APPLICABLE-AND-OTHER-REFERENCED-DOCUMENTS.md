@@ -1,5 +1,3 @@
-# APPLICABLE AND OTHER REFERENCED DOCUMENTS
-
 ## Applicable Documents
 
 
