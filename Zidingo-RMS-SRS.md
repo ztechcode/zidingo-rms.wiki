@@ -15,7 +15,7 @@
 
 ## Document Overview and Use
 
-# APPLICABLE AND OTHER REFERENCED DOCUMENTS
+# APPLICABLE & REFERENCED DOCUMENTS
 
 ## Applicable Documents
 
