@@ -6,6 +6,6 @@ A survey of the open source market has shown that most of the available products
 
 Zidingo RMS aims to fill the gap, so that **freelance systems engineering professionals** and **Very Small & Medium Entities (VSME)** as defined in [ISO/IEC 29110](http://www.iso.org/iso/catalogue_detail?csnumber=62711) can undertake low to medium budget projects without investing large sums of money on engineering tools.
 
-Zidingo RMS is intended to be standards compliant to allow import/export of requirements with other tools as well as to interface with other project tools like [CMDBuild](http://www.cmdbuild.org/en/) for configuration management.
+Zidingo RMS is intended to be standards compliant to allow import/export of requirements to and from other tools as well as to interface with other project tools like [CMDBuild](http://www.cmdbuild.org/en/) for configuration management.
 
 Please look at the [Zidingo RMS Software Requirements Specification](https://github.com/zafritech/zidingo-rms/wiki/Zidingo-RMS-SRS) for details. Any comments and contributions are welcome.
