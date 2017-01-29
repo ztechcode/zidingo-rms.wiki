@@ -8,4 +8,4 @@ Zidingo RMS aims to fill the gap, so that **freelance systems engineering profes
 
 Zidingo RMS is intended to be standards compliant to allow import/export of requirements with other tools as well as to interface with other project tools like [CMDBuild](http://www.cmdbuild.org/en/) for configuration management.
 
-Please look at the Zidingo RMS Software Requirements Specification for details. Any comments and contributions are welcome.
+Please look at the [Zidingo RMS Software Requirements Specification](https://github.com/zafritech/zidingo-rms/wiki/Zidingo-RMS-SRS) for details. Any comments and contributions are welcome.
